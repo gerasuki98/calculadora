@@ -1,0 +1,34 @@
+<main class="calculadora-pagina">
+  <section class="calculadora" aria-label="Calculadora">
+    <h1>Calculadora</h1>
+
+    <div class="pantalla" aria-live="polite">
+      <output class="expresion">{{ calculadora.expression() }}</output>
+      <output class="resultado">{{ calculadora.preview() }}</output>
+    </div>
+
+    <div class="teclas" aria-label="Teclas de la calculadora">
+      <button type="button" class="tecla tecla-limpiar" (click)="limpiar()">C</button>
+      <button type="button" class="tecla tecla-operacion" (click)="elegirOperacion('/')">÷</button>
+      <button type="button" class="tecla tecla-operacion" (click)="elegirOperacion('*')">×</button>
+      <button type="button" class="tecla tecla-operacion" (click)="elegirOperacion('-')">−</button>
+
+      <button type="button" class="tecla" (click)="agregarDigito('7')">7</button>
+      <button type="button" class="tecla" (click)="agregarDigito('8')">8</button>
+      <button type="button" class="tecla" (click)="agregarDigito('9')">9</button>
+      <button type="button" class="tecla tecla-operacion tecla-mas" (click)="elegirOperacion('+')">+</button>
+
+      <button type="button" class="tecla" (click)="agregarDigito('4')">4</button>
+      <button type="button" class="tecla" (click)="agregarDigito('5')">5</button>
+      <button type="button" class="tecla" (click)="agregarDigito('6')">6</button>
+
+      <button type="button" class="tecla" (click)="agregarDigito('1')">1</button>
+      <button type="button" class="tecla" (click)="agregarDigito('2')">2</button>
+      <button type="button" class="tecla" (click)="agregarDigito('3')">3</button>
+      <button type="button" class="tecla tecla-resultados" (click)="calcularResultado()">=</button>
+
+      <button type="button" class="tecla tecla-cero" (click)="agregarDigito('0')">0</button>
+      <button type="button" class="tecla" (click)="agregarDecimal()">.</button>
+    </div>
+  </section>
+</main>
